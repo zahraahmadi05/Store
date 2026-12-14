@@ -1,23 +1,26 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import Container from "../container/Container";
 
 function Navbar() {
   return (
-    <div className="h-4 border-b shadow flex justify-between flex-row-reverse">
-      <ul className="flex">
-        <li>
-          <Link to="/">خانه</Link>
-        </li>
-        <li>
-          <Link to="/store">فروشگاه</Link>
-        </li>
-      </ul>
+    <Container>
+      <div className="h-16 mt-8 px-6 border-b shadow rounded-3xl flex items-center justify-between flex-row-reverse">
+        <ul className="flex gap-4 text-lg font-medium">
+          <li>
+            <Link to="/">خانه</Link>
+          </li>
+          <li>
+            <Link to="/store">فروشگاه</Link>
+          </li>
+        </ul>
 
-      <div>
-        <button>سبد خرید</button>
+        <div className="text-lg font-medium">
+          <button>سبد خرید</button>
+        </div>
       </div>
-    </div>
+    </Container>
   );
 }
 
-export default Navbar();
+export default Navbar;
