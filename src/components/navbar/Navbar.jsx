@@ -16,7 +16,9 @@ function Navbar() {
         </ul>
 
         <div className="text-lg font-medium">
-          <button>سبد خرید</button>
+          <Link to="/cart">
+            <button className="cursor-pointer">سبد خرید</button>
+          </Link>
         </div>
       </div>
     </Container>
