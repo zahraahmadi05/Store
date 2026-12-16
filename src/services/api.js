@@ -4,9 +4,12 @@ const client = axios.create({
   baseURL: "http://localhost:8000",
 });
 
-async function getProducts() {
+export async function getProducts() {
   const { data } = await client("/products");
   return data;
 }
 
-export default getProducts;
+export async function getProduct(id) {
+  const { data } = await client("/products");
+  return data[0].find((p) => p.id === Number(id));
+}

@@ -1,47 +1,48 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import Container from "../../components/container/Container";
 import Button from "../../components/button/Button";
+import { getProduct } from "../../services/api";
 
 function Product() {
   const params = useParams();
+  const [product, setProduct] = useState(null);
+
+  useEffect(() => {
+    getProduct(params.id).then((result) => {
+      setProduct(result);
+    });
+  }, []);
+
+  if (!product)
+    return (
+      <p className="text-center mt-8 text-red-600 font-bold text-2xl">
+        Loading...
+      </p>
+    );
+
   return (
-    <div>
-      <Container>
-        <div className="h-96 grid grid-cols-12 shadow mt-8">
-          <div className="col-span-10 rounded-2xl text-right p-4 font-medium">
-            <h1>:عنوان محصول</h1>
-            <div>
-              <p className="mt-2">قیمت: $1000</p>
-              <p className="mt-2">
-                Messi is THE GOAT 💋🦌 Messi is THE GOAT 💋🦌 Messi is THE GOAT
-                💋🦌 Messi is THE GOAT 💋🦌 Messi is THE GOAT 💋🦌 Messi is THE
-                GOAT 💋🦌 Messi is THE GOAT 💋🦌 Messi is THE GOAT 💋🦌 Messi is
-                THE GOAT 💋🦌 Messi is THE GOAT 💋🦌 Messi is THE GOAT 💋🦌
-                Messi is THE GOAT 💋🦌 Messi is THE GOAT 💋🦌 Messi is THE GOAT
-                💋🦌 Messi is THE GOAT 💋🦌 Messi is THE GOAT 💋🦌 Messi is THE
-                GOAT 💋🦌 Messi is THE GOAT 💋🦌 Messi is THE GOAT 💋🦌 Messi is
-                THE GOAT 💋🦌 Messi is THE GOAT 💋🦌 Messi is THE GOAT 💋🦌
-                Messi is THE GOAT 💋🦌 Messi is THE GOAT 💋🦌 Messi is THE GOAT
-                💋🦌 Messi is THE GOAT 💋🦌 Messi is THE GOAT 💋🦌
-              </p>
-            </div>
-          </div>
-
-          <div className="bg-blue-200 col-span-2 rounded-lg">
-            <img
-              className="shrink rounded-2xl h-80 p-2 w-50"
-              src="/src/assets/img/download (17).jpg"
-              alt=""
-            />
-
-            <Button variant="primary" onClick={() => alert("Hi")}>
-              Add to cart
-            </Button>
-          </div>
+    <Container>
+      <div className="grid grid-cols-12 shadow mt-8 rounded-2xl">
+        <div className="col-span-10 text-right p-4 font-medium text-xl">
+          <h1 className="text-orange-600">{product.title}</h1>
+          <p className="mt-4 text-olive-700">قیمت: ${product.price}</p>
+          <p className="mt-4 text-indigo-600">{product.description}</p>
+          <p className="mt-4 text-emerald-700">امتیاز: {product.rating.rate}</p>
         </div>
-      </Container>
-    </div>
+
+        <div className="col-span-2 p-2">
+          <img
+            className="rounded-2xl h-80 w-full object-contain"
+            src={product.image}
+            alt={product.title}
+          />
+          <Button variant="primary" onClick={() => alert("Hi")}>
+            Add to cart
+          </Button>
+        </div>
+      </div>
+    </Container>
   );
 }
 

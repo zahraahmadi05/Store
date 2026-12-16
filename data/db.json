@@ -3,183 +3,163 @@
     [
       {
         "id": 1,
-        "title": "Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",
-        "price": 109.95,
-        "description": "Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday",
-        "category": "men's clothing",
+        "title": "Vacuum cleaner",
+        "price": "100",
+        "description": "جاروبرقی برای نظافت روزمره‌ی خانه و جمع‌آوری گردوغبار از کف و فرش.",
         "image": "https://dkstatics-public.digikala.com/digikala-products/8ff4890bd81f75b02895e1e117d0c8d2228042a2_1724167365.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80/format,webp",
         "rating": { "rate": 3.9, "count": 120 }
       },
       {
         "id": 2,
-        "title": "Mens Casual Premium Slim Fit T-Shirts ",
-        "price": 22.3,
-        "description": "Slim-fitting style, contrast raglan long sleeve, three-button henley placket, light weight & soft fabric for breathable and comfortable wearing. And Solid stitched shirts with round neck made for durability and a great fit for casual fashion wear and diehard baseball fans. The Henley style round neckline includes a three-button placket.",
-        "category": "men's clothing",
+        "title": "Water purification device",
+        "price": 400,
+        "description": "دستگاه تصفیه‌ی آب برای کاهش آلودگی و بهبود کیفیت آب آشامیدنی.",
         "image": "https://dkstatics-public.digikala.com/digikala-products/0943b5d6e83f10140ff337df1e158e4e4e077988_1787419889.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80/format,webp",
         "rating": { "rate": 4.1, "count": 259 }
       },
       {
         "id": 3,
-        "title": "Mens Cotton Jacket",
-        "price": 55.99,
-        "description": "great outerwear jackets for Spring/Autumn/Winter, suitable for many occasions, such as working, hiking, camping, mountain/rock climbing, cycling, traveling or other outdoors. Good gift choice for you or your family member. A warm hearted love to Father, husband or son in this thanksgiving or Christmas Day.",
-        "category": "men's clothing",
+        "title": "Vacuum cleaner",
+        "price": 100,
+        "description": "جاروبرقی مناسب نظافت منزل، با کاربری ساده و سریع.",
         "image": "https://dkstatics-public.digikala.com/digikala-products/5411bdb760d1835d9732afb5a809c29955f41750_1677063287.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80/format,webp",
         "rating": { "rate": 4.7, "count": 500 }
       },
       {
         "id": 4,
-        "title": "Mens Casual Slim Fit",
-        "price": 15.99,
-        "description": "The color could be slightly different between on the screen and in practice. / Please note that body builds vary by person, therefore, detailed size information should be reviewed below on the product description.",
-        "category": "men's clothing",
+        "title": "Xiaomi modem device",
+        "price": 999,
+        "description": "مودم شیائومی برای ایجاد و مدیریت شبکه‌ی اینترنت در خانه یا محل کار.",
         "image": "https://dkstatics-public.digikala.com/digikala-products/ea132f8d47b60ecb23263ca23b87e76660565e23_1754838279.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80/format,webp",
         "rating": { "rate": 2.1, "count": 430 }
       },
       {
         "id": 5,
-        "title": "John Hardy Women's Legends Naga Gold & Silver Dragon Station Chain Bracelet",
-        "price": 695,
-        "description": "From our Legends Collection, the Naga was inspired by the mythical water dragon that protects the ocean's pearl. Wear facing inward to be bestowed with love and abundance, or outward for protection.",
-        "category": "jewelery",
+        "title": "Vitamin D3",
+        "price": 60,
+        "description": "مکمل ویتامین D3 برای تأمین ویتامین D مورد نیاز بدن. قبل از مصرف با پزشک یا داروساز مشورت کنید.",
         "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
         "rating": { "rate": 4.6, "count": 400 }
       },
       {
         "id": 6,
-        "title": "Solid Gold Petite Micropave ",
-        "price": 168,
-        "description": "Satisfaction Guaranteed. Return or exchange any order within 30 days.Designed and sold by Hafeez Center in the United States. Satisfaction Guaranteed. Return or exchange any order within 30 days.",
-        "category": "jewelery",
+        "title": "Magniforte",
+        "price": 10,
+        "description": "مکمل غذایی مگنیفورته. قبل از مصرف با پزشک یا داروساز مشورت کنید.",
         "image": "https://dkstatics-public.digikala.com/digikala-products/bbd607ee3a612dda2baaf12ef62a8ff2dc8a83fa_1602004475.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-        "rating": { "rate": 3.9, "count": 70 }
+        "rating": { "rate": 4.6, "count": 400 }
       },
       {
         "id": 7,
-        "title": "White Gold Plated Princess",
-        "price": 9.99,
-        "description": "Classic Created Wedding Engagement Solitaire Diamond Promise Ring for Her. Gifts to spoil your love more for Engagement, Wedding, Anniversary, Valentine's Day...",
-        "category": "jewelery",
+        "title": "Sunscreen",
+        "price": 80,
+        "description": "کرم ضدآفتاب برای محافظت از پوست در برابر آفتاب.",
         "image": "https://dkstatics-public.digikala.com/digikala-products/4f9e4d4972d7878c553096e7456e2ee1d1da4bed_1754245493.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-        "rating": { "rate": 3, "count": 400 }
+        "rating": { "rate": 3.9, "count": 70 }
       },
       {
         "id": 8,
-        "title": "Pierced Owl Rose Gold Plated Stainless Steel Double",
-        "price": 10.99,
-        "description": "Rose Gold Plated Double Flared Tunnel Plug Earrings. Made of 316L Stainless Steel",
-        "category": "jewelery",
+        "title": "Eyeliner",
+        "price": 90,
+        "description": "خط چشم برای آرایش و حالت‌دادن به چشم‌ها.",
         "image": "https://dkstatics-public.digikala.com/digikala-products/6e9fc5f500d4cbe714825b963cb0305d291b73c3_1635866190.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-        "rating": { "rate": 1.9, "count": 100 }
+        "rating": { "rate": 3.9, "count": 70 }
       },
       {
         "id": 9,
-        "title": "WD 2TB Elements Portable External Hard Drive - USB 3.0 ",
-        "price": 64,
-        "description": "USB 3.0 and USB 2.0 Compatibility Fast data transfers Improve PC Performance High Capacity; Compatibility Formatted NTFS for Windows 10, Windows 8.1, Windows 7; Reformatting may be required for other operating systems; Compatibility may vary depending on user’s hardware configuration and operating system",
-        "category": "electronics",
+        "title": "Xiaomi",
+        "price": 1000,
+        "description": "محصولی از برند شیائومی.",
         "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-        "rating": { "rate": 3.3, "count": 203 }
+        "rating": { "rate": 3.9, "count": 70 }
       },
       {
         "id": 10,
-        "title": "SanDisk SSD PLUS 1TB Internal SSD - SATA III 6 Gb/s",
-        "price": 109,
-        "description": "Easy upgrade for faster boot up, shutdown, application load and response (As compared to 5400 RPM SATA 2.5” hard drive; Based on published specifications and internal benchmarking tests using PCMark vantage scores) Boosts burst write performance, making it ideal for typical PC workloads The perfect balance of performance and reliability Read/write speeds of up to 535MB/s/450MB/s (Based on internal testing; Performance may vary depending upon drive capacity, host device, OS and application.)",
-        "category": "electronics",
+        "title": "Omega-3",
+        "price": 30,
+        "description": "مکمل امگا ۳ برای تأمین اسیدهای چرب ضروری. قبل از مصرف با پزشک یا داروساز مشورت کنید.",
         "image": "https://dkstatics-public.digikala.com/digikala-products/9d2f1dbce14414b9c17025b20acfcb1abf7f9f99_1651483015.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-        "rating": { "rate": 2.9, "count": 470 }
+        "rating": { "rate": 3, "count": 400 }
       },
       {
         "id": 11,
-        "title": "Silicon Power 256GB SSD 3D NAND A55 SLC Cache Performance Boost SATA III 2.5",
-        "price": 109,
-        "description": "3D NAND flash are applied to deliver high transfer speeds Remarkable transfer speeds that enable faster bootup and improved overall system performance. The advanced SLC Cache Technology allows performance boost and longer lifespan 7mm slim design suitable for Ultrabooks and Ultra-slim notebooks. Supports TRIM command, Garbage Collection technology, RAID, and ECC (Error Checking & Correction) to provide the optimized performance and enhanced reliability.",
-        "category": "electronics",
+        "title": "Vacuum cleaner",
+        "price": 100,
+        "description": "جاروبرقی برای نظافت و تمیز نگه‌داشتن محیط خانه.",
         "image": "https://dkstatics-public.digikala.com/digikala-products/30ff78bbf59aca698e7880171c09aa1bfce270cd_1765276471.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80/format,webp",
-        "rating": { "rate": 4.8, "count": 319 }
+        "rating": { "rate": 1.9, "count": 100 }
       },
       {
         "id": 12,
-        "title": "WD 4TB Gaming Drive Works with Playstation 4 Portable External Hard Drive",
-        "price": 114,
-        "description": "Expand your PS4 gaming experience, Play anywhere Fast and easy, setup Sleek design with high capacity, 3-year manufacturer's limited warranty",
-        "category": "electronics",
+        "title": "AirPods",
+        "price": 400,
+        "description": "ایرپاد بی‌سیم برای گوش‌دادن به موسیقی و برقراری تماس.",
         "image": "https://dkstatics-public.digikala.com/digikala-products/98bb110cefc58dcc0ed96eff8914c2bb3d48d318_1786533653.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-        "rating": { "rate": 4.8, "count": 400 }
+        "rating": { "rate": 3.3, "count": 203 }
       },
       {
         "id": 13,
-        "title": "Acer SB220Q bi 21.5 inches Full HD (1920 x 1080) IPS Ultra-Thin",
-        "price": 599,
-        "description": "21. 5 inches Full HD (1920 x 1080) widescreen IPS display And Radeon free Sync technology. No compatibility for VESA Mount Refresh Rate: 75Hz - Using HDMI port Zero-frame design | ultra-thin | 4ms response time | IPS panel Aspect ratio - 16: 9. Color Supported - 16. 7 million colors. Brightness - 250 nit Tilt angle -5 degree to 15 degree. Horizontal viewing angle-178 degree. Vertical viewing angle-178 degree 75 hertz",
-        "category": "electronics",
+        "title": "Electric heater",
+        "price": 690,
+        "description": "بخاری برقی برای گرم‌کردن فضا در روزهای سرد.",
         "image": "https://dkstatics-public.digikala.com/digikala-products/2243806d0d2210f69386b459bef373b244a5f427_1786910156.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80/format,webp",
-        "rating": { "rate": 2.9, "count": 250 }
+        "rating": { "rate": 2.9, "count": 470 }
       },
       {
         "id": 14,
-        "title": "Samsung 49-Inch CHG90 144Hz Curved Gaming Monitor (LC49HG90DMNXZA) – Super Ultrawide Screen QLED ",
-        "price": 999.99,
-        "description": "49 INCH SUPER ULTRAWIDE 32:9 CURVED GAMING MONITOR with dual 27 inch screen side by side QUANTUM DOT (QLED) TECHNOLOGY, HDR support and factory calibration provides stunningly realistic and accurate color and contrast 144HZ HIGH REFRESH RATE and 1ms ultra fast response time work to eliminate motion blur, ghosting, and reduce input lag",
-        "category": "electronics",
+        "title": "Folicogen",
+        "price": 40,
+        "description": "مکمل غذایی فولیکوژن. قبل از مصرف با پزشک یا داروساز مشورت کنید.",
         "image": "https://dkstatics-public.digikala.com/digikala-products/c3ac47d789d5634545f8459fe4b80510ef828910_1603012616.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-        "rating": { "rate": 2.2, "count": 140 }
+        "rating": { "rate": 4.8, "count": 319 }
       },
       {
         "id": 15,
-        "title": "BIYLACLESEN Women's 3-in-1 Snowboard Jacket Winter Coats",
-        "price": 56.99,
-        "description": "Note:The Jackets is US standard size, Please choose size as your usual wear Material: 100% Polyester; Detachable Liner Fabric: Warm Fleece. Detachable Functional Liner: Skin Friendly, Lightweigt and Warm.Stand Collar Liner jacket, keep you warm in cold weather. Zippered Pockets: 2 Zippered Hand Pockets, 2 Zippered Pockets on Chest (enough to keep cards or keys)and 1 Hidden Pocket Inside.Zippered Hand Pockets and Hidden Pocket keep your things secure. Humanized Design: Adjustable and Detachable Hood and Adjustable cuff to prevent the wind and water,for a comfortable fit. 3 in 1 Detachable Design provide more convenience, you can separate the coat and inner as needed, or wear it together. It is suitable for different season and help you adapt to different climates",
-        "category": "women's clothing",
+        "title": "Bag",
+        "price": 600,
+        "description": "کیف مناسب استفاده‌ی روزمره و حمل وسایل شخصی.",
         "image": "https://dkstatics-public.digikala.com/digikala-products/df4c081502d0f758eca0cd7b7c1287910a5dbe25_1794906280.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80/format,webp",
-        "rating": { "rate": 2.6, "count": 235 }
+        "rating": { "rate": 4.8, "count": 400 }
       },
       {
         "id": 16,
-        "title": "Lock and Love Women's Removable Hooded Faux Leather Moto Biker Jacket",
-        "price": 29.95,
-        "description": "100% POLYURETHANE(shell) 100% POLYESTER(lining) 75% POLYESTER 25% COTTON (SWEATER), Faux leather material for style and comfort / 2 pockets of front, 2-For-One Hooded denim style faux leather jacket, Button detail on waist / Detail stitching at sides, HAND WASH ONLY / DO NOT BLEACH / LINE DRY / DO NOT IRON",
-        "category": "women's clothing",
+        "title": "Foundation",
+        "price": 50,
+        "description": "کرم پودر برای یکدست‌کردن رنگ پوست و پایه‌ی آرایش.",
         "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-        "rating": { "rate": 2.9, "count": 340 }
+        "rating": { "rate": 2.9, "count": 250 }
       },
       {
         "id": 17,
-        "title": "Rain Jacket Women Windbreaker Striped Climbing Raincoats",
-        "price": 39.99,
-        "description": "Lightweight perfet for trip or casual wear---Long sleeve with hooded, adjustable drawstring waist design. Button and zipper front closure raincoat, fully stripes Lined and The Raincoat has 2 side pockets are a good size to hold all kinds of things, it covers the hips, and the hood is generous but doesn't overdo it.Attached Cotton Lined Hood with Adjustable Drawstrings give it a real styled look.",
-        "category": "women's clothing",
+        "title": "Butter",
+        "price": 40,
+        "description": "کره برای مصرف در صبحانه و آشپزی.",
         "image": "https://dkstatics-public.digikala.com/digikala-products/24431d2d9405044123d614ea80bc983c9fdc398f_1622619920.jpg?x-oss-process=image/resize,m_lfit,h_400,w_400/quality,q_90/format,webp",
-        "rating": { "rate": 3.8, "count": 679 }
+        "rating": { "rate": 2.2, "count": 140 }
       },
       {
         "id": 18,
-        "title": "MBJ Women's Solid Short Sleeve Boat Neck V ",
-        "price": 9.85,
-        "description": "95% RAYON 5% SPANDEX, Made in USA or Imported, Do Not Bleach, Lightweight fabric with great stretch for comfort, Ribbed on sleeves and neckline / Double stitching on bottom hem",
-        "category": "women's clothing",
+        "title": "Butter",
+        "price": 60,
+        "description": "کره مناسب صبحانه، پخت‌وپز و شیرینی‌پزی.",
         "image": "https://dkstatics-public.digikala.com/digikala-products/e09a0c05ebe60c6359091191b6d9bf73dfe8ef95_1698822149.jpg?x-oss-process=image/resize,m_lfit,h_400,w_400/quality,q_90/format,webp",
-        "rating": { "rate": 4.7, "count": 130 }
+        "rating": { "rate": 2.6, "count": 235 }
       },
       {
         "id": 19,
-        "title": "Opna Women's Short Sleeve Moisture",
-        "price": 7.95,
-        "description": "100% Polyester, Machine wash, 100% cationic polyester interlock, Machine Wash & Pre Shrunk for a Great Fit, Lightweight, roomy and highly breathable with moisture wicking fabric which helps to keep moisture away, Soft Lightweight Fabric with comfortable V-neck collar and a slimmer fit, delivers a sleek, more feminine silhouette and Added Comfort",
-        "category": "women's clothing",
+        "title": "Coconut milk",
+        "price": 30,
+        "description": "شیر نارگیل برای استفاده در غذاها، دسرها و نوشیدنی‌ها.",
         "image": "https://dkstatics-public.digikala.com/jet-public/7ce22a8d082482158d18910233405365bbbae378_1758436707.jpg?x-oss-process=image/resize,m_lfit,h_400,w_400/quality,q_90/format,webp",
-        "rating": { "rate": 4.5, "count": 146 }
+        "rating": { "rate": 2.9, "count": 340 }
       },
       {
         "id": 20,
-        "title": "DANVOUY Womens T Shirt Casual Cotton Short",
-        "price": 12.99,
-        "description": "95%Cotton,5%Spandex, Features: Casual, Short Sleeve, Letter Print,V-Neck,Fashion Tees, The fabric is soft and has some stretch., Occasion: Casual/Office/Beach/School/Home/Street. Season: Spring,Summer,Autumn,Winter.",
-        "category": "women's clothing",
+        "title": "Hands-free headset",
+        "price": 200,
+        "description": "هدست هندزفری برای گوش‌دادن به صدا و صحبت در تماس‌ها.",
         "image": "https://dkstatics-public.digikala.com/digikala-products/8b4ee9659941b8daef50c3d87f473bc544150922_1795121340.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
-        "rating": { "rate": 3.6, "count": 145 }
+        "rating": { "rate": 3.8, "count": 679 }
       }
     ]
   ]
