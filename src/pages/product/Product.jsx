@@ -1,12 +1,15 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import Container from "../../components/container/Container";
 import Button from "../../components/button/Button";
 import { getProduct } from "../../services/api";
+import { useShoppingCartContext } from "../../context/ShoppingCartContext";
 
 function Product() {
   const params = useParams();
   const [product, setProduct] = useState(null);
+
+  const { cartItems } = useShoppingCartContext();
 
   useEffect(() => {
     getProduct(params.id).then((result) => {

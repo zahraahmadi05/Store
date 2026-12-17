@@ -2,8 +2,11 @@ import React from "react";
 import Container from "../../components/container/Container";
 import CartItem from "../../components/cartitem/CartItem";
 import Button from "../../components/button/Button";
+import { useShoppingCartContext } from "../../context/ShoppingCartContext";
 
 function Cart() {
+  const { cartItems } = useShoppingCartContext();
+
   return (
     <div>
       <Container>
