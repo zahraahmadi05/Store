@@ -9,13 +9,20 @@ function Product() {
   const params = useParams();
   const [product, setProduct] = useState(null);
 
-  const { cartItems } = useShoppingCartContext();
+  const {
+    handleIncreaseProductQty,
+    handleDecreaseProductQty,
+    cartItems,
+    getProductQty,
+  } = useShoppingCartContext();
 
   useEffect(() => {
     getProduct(params.id).then((result) => {
       setProduct(result);
     });
   }, []);
+
+  console.log(cartItems);
 
   if (!product)
     return (
@@ -40,9 +47,32 @@ function Product() {
             src={product.image}
             alt={product.title}
           />
-          <Button variant="primary" onClick={() => alert("Hi")}>
-            Add to cart
-          </Button>
+
+          {getProductQty(params.id) === 0 ? (
+            <Button
+              onClick={() => handleIncreaseProductQty(params.id)}
+              variant="primary"
+            >
+              Add to cart
+            </Button>
+          ) : (
+            <div className="flex items-center justify-center gap-3 mt-4">
+              <Button
+                onClick={() => handleIncreaseProductQty(params.id)}
+                variant="primary"
+              >
+                +
+              </Button>
+
+              <span className="text-xl font-medium">
+                {getProductQty(params.id)}
+              </span>
+
+              <Button onClick={() => handleDecreaseProductQty(params.id)}>
+                -
+              </Button>
+            </div>
+          )}
         </div>
       </div>
     </Container>

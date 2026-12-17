@@ -1,7 +1,7 @@
 import React from "react";
 
 const variants = {
-  primary: "bg-blue-500 text-white hover:bg-blue-900",
+  primary: "bg-blue-500 text-white font-medium hover:bg-blue-900 w-30",
   secondary: "bg-gray-200 text-black hover:bg-gray-300",
   success: "bg-green-600 text-white hover:bg-green-400 hover:text-black",
   remove: "bg-red-600 hover:bg-red-400",
