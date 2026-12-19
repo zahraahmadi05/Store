@@ -49,6 +49,14 @@ export function ShoppingCartProvider({ children }) {
     return cartItems.find((item) => item.id == id)?.qty || 0;
   };
 
+  const handleRemoveProduct = (id) => {
+    setCartItems((currentItems) =>
+      currentItems.filter((item) => item.id != id),
+    );
+  };
+
+  const cartQty = cartItems.reduce((totalQty, item) => totalQty + item.qty, 0);
+
   return (
     <ShoppingCartContext.Provider
       value={{
@@ -56,6 +64,8 @@ export function ShoppingCartProvider({ children }) {
         handleIncreaseProductQty,
         handleDecreaseProductQty,
         getProductQty,
+        handleRemoveProduct,
+        cartQty,
       }}
     >
       {children}

@@ -1,8 +1,9 @@
-import React from "react";
 import { Link } from "react-router-dom";
 import Container from "../container/Container";
+import { useShoppingCartContext } from "../../context/ShoppingCartContext";
 
 function Navbar() {
+  const { cartQty } = useShoppingCartContext();
   return (
     <Container>
       <div className="h-16 mt-8 px-6 bg-blue-100 shadow rounded-3xl flex items-center justify-between flex-row-reverse">
@@ -17,7 +18,12 @@ function Navbar() {
 
         <div className="text-lg font-medium text-gray-800">
           <Link to="/cart">
-            <button className="cursor-pointer">سبد خرید</button>
+            <button className="cursor-pointer">
+              <img src="src/assets/img/basket.svg" alt="" className="w-10" />
+            </button>
+            <span className="bg-red-600 text-white text-2xl font-medium rounded-full px-2">
+              {cartQty !== 0 ? cartQty : ""}
+            </span>
           </Link>
         </div>
       </div>

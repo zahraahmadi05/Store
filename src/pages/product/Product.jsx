@@ -14,6 +14,7 @@ function Product() {
     handleDecreaseProductQty,
     cartItems,
     getProductQty,
+    handleRemoveProduct,
   } = useShoppingCartContext();
 
   useEffect(() => {
@@ -21,8 +22,6 @@ function Product() {
       setProduct(result);
     });
   }, []);
-
-  console.log(cartItems);
 
   if (!product)
     return (
@@ -53,25 +52,30 @@ function Product() {
               onClick={() => handleIncreaseProductQty(params.id)}
               variant="primary"
             >
-              Add to cart
+              اضافه به سبد
             </Button>
           ) : (
-            <div className="flex items-center justify-center gap-3 mt-4">
-              <Button
-                onClick={() => handleIncreaseProductQty(params.id)}
-                variant="primary"
-              >
-                +
-              </Button>
+            <>
+              <div className="flex items-center justify-center gap-3 mt-4">
+                <Button
+                  onClick={() => handleIncreaseProductQty(params.id)}
+                  variant="primary"
+                >
+                  +
+                </Button>
 
-              <span className="text-xl font-medium">
-                {getProductQty(params.id)}
-              </span>
+                <span className="text-xl font-medium">
+                  {getProductQty(params.id)}
+                </span>
 
-              <Button onClick={() => handleDecreaseProductQty(params.id)}>
-                -
-              </Button>
-            </div>
+                <Button onClick={() => handleDecreaseProductQty(params.id)}>
+                  -
+                </Button>
+                <Button onClick={() => handleRemoveProduct(params.id)}>
+                  حذف از سبد
+                </Button>
+              </div>
+            </>
           )}
         </div>
       </div>

@@ -11,10 +11,9 @@ function Cart() {
     <div>
       <Container>
         <div>
-          <CartItem />
-          <CartItem />
-          <CartItem />
-          <CartItem />
+          {cartItems.map((item) => (
+            <CartItem {...item} />
+          ))}
         </div>
 
         <div className="text-right mt-4 p-4 text-lg font-medium text-cyan-600 bg-blue-100 rounded-2xl">
