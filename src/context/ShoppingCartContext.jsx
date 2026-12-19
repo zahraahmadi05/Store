@@ -1,4 +1,5 @@
-import { createContext, useContext, useState } from "react";
+import { createContext, useContext } from "react";
+import { useLocalStorage } from "../hooks/LocalStorage";
 
 export const ShoppingCartContext = createContext({});
 
@@ -7,7 +8,7 @@ export const useShoppingCartContext = () => {
 };
 
 export function ShoppingCartProvider({ children }) {
-  const [cartItems, setCartItems] = useState([]);
+  const [cartItems, setCartItems] = useLocalStorage("cartItems", []);
 
   const handleIncreaseProductQty = (id) => {
     setCartItems((currentItems) => {
