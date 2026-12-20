@@ -1,9 +1,10 @@
 import { Link } from "react-router-dom";
 import Container from "../container/Container";
 import { useShoppingCartContext } from "../../context/ShoppingCartContext";
+import Button from "../button/Button";
 
 function Navbar() {
-  const { cartQty } = useShoppingCartContext();
+  const { cartQty, handleLogOut } = useShoppingCartContext();
   return (
     <Container>
       <div className="h-16 mt-8 px-6 bg-blue-100 shadow rounded-3xl flex items-center justify-between flex-row-reverse">
@@ -16,7 +17,10 @@ function Navbar() {
           </li>
         </ul>
 
-        <div className="text-lg font-medium text-gray-800">
+        <div className="flex text-lg font-medium text-gray-800">
+          <Button onClick={handleLogOut} className="font-medium" to="/cart">
+            Logout
+          </Button>
           <Link to="/cart">
             <button className="cursor-pointer">
               <img src="src/assets/img/basket.svg" alt="" className="w-10" />

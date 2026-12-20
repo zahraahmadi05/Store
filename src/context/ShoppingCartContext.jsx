@@ -1,5 +1,6 @@
 import { createContext, useContext } from "react";
 import { useLocalStorage } from "../hooks/LocalStorage";
+import { login } from "../services/api";
 
 export const ShoppingCartContext = createContext({});
 
@@ -58,6 +59,18 @@ export function ShoppingCartProvider({ children }) {
 
   const cartQty = cartItems.reduce((totalQty, item) => totalQty + item.qty, 0);
 
+  const [isLogin, setIsLogin] = useLocalStorage("isLogin", false);
+
+  const handleLogin = () => {
+    login("zara", "1234").finally(() => {
+      setIsLogin(true);
+    });
+  };
+
+  const handleLogOut = () => {
+    setIsLogin(false);
+  };
+
   return (
     <ShoppingCartContext.Provider
       value={{
@@ -67,6 +80,9 @@ export function ShoppingCartProvider({ children }) {
         getProductQty,
         handleRemoveProduct,
         cartQty,
+        isLogin,
+        handleLogin,
+        handleLogOut,
       }}
     >
       {children}
